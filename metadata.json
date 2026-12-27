@@ -1,0 +1,5 @@
+{
+  "name": "Backtester Portafoglio - Il Salvadanaio",
+  "description": "Uno strumento avanzato per consulenti finanziari indipendenti per effettuare il backtest di portafogli di investimento. Gli utenti possono inserire fino a 20 ticker con i rispettivi pesi e un valore di investimento iniziale per analizzare la performance storica, incluse metriche chiave come rendimento annuo, volatilità, max drawdown, indice di Sharpe e correlazione tra gli asset.",
+  "requestFramePermissions": []
+}
